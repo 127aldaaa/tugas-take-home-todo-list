@@ -1,0 +1,143 @@
+body {
+  background: hotpink; 
+  color: hotpink;
+  font-family: 'Lucida Sans';
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 90px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  background: pink;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px hotpink;
+}
+
+#itemInput {
+  width: 100px;
+  border: 2px solid hotpink;
+  border-radius: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  display: block;
+}
+form input::placeholder {
+  color: pink;
+}
+
+h1 {
+  text-align: center;
+  color: hotpink;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid hotpink;
+  border-radius: 6px;
+  outline: none;
+  background: white;
+  color: palevioletred;
+}
+
+form input::placeholder {
+  color: pink;
+}
+
+.btn {
+  padding: 10px 13px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn.add {
+  background: hotpink;
+  color: white;
+}
+
+.btn.add:hover {
+  background: pink;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  background: white;
+  border: 2px solid hotpink;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  background: hotpink;
+  color: pink;
+}
+
+.action-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-left: 13px;
+  margin-right: 10px;
+  
+}
+
+.action-btn.delete-btn {
+  background: hotpink;
+  color: white;
+}
+
+.action-btn.delete-btn:hover {
+  background: hotpink;
+}
+
+.action-btn.done-btn {
+  background: white;
+  color: hotpink;
+  border: 1px solid hotpink;
+}
+
+.action-btn.done-btn:hover {
+  background: hotpink;
+  color: white;
+}
+
+.invalid {
+    box-shadow: 0 3px 10px red;
+}
+
+#errorMessage {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 4px;
+}
